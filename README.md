@@ -147,6 +147,5 @@
 
 <br>
 
-Credit: [Abdul Khalid](https://github.com/0xabdulkhalid)
 
 Last Edited on: 10/10/2023
